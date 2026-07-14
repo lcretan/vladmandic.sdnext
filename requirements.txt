@@ -1,5 +1,5 @@
 # required for python 3.12
-setuptools==69.5.1
+setuptools==78.1.1
 
 # standard
 patch-ng
@@ -39,22 +39,22 @@ httpx==0.24.1
 compel==2.0.3
 torchsde==0.2.6
 antlr4-python3-runtime==4.9.3
-requests==2.32.3
+requests==2.33.0
 tqdm==4.67.1
 accelerate==1.6.0
 opencv-contrib-python-headless==4.9.0.80
 einops==0.4.1
-gradio==3.43.2
+gradio==6.15.0
 huggingface_hub==0.31.2
 numexpr==2.10.2
 numpy==1.26.4
 numba==0.61.2
-protobuf==4.25.3
-pytorch_lightning==1.9.4
+protobuf==5.29.6
+pytorch_lightning==2.6.1
 tokenizers==0.21.1
-transformers==4.51.3
-urllib3==1.26.19
-Pillow==10.4.0
+transformers==5.5.0
+urllib3==2.7.0
+Pillow==12.2.0
 timm==0.9.16
 pydantic==1.10.21
 pyparsing==3.1.4
